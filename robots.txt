@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://climayservicios.surge.sh/sitemap.xml
+Sitemap: https://infogrupokoal-ship-it.github.io/clima-y-servicios-valencia/sitemap.xml
